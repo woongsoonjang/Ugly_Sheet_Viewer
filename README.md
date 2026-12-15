@@ -135,3 +135,10 @@ The detail search does not filter the records table. Its search text and the emp
 
 `Data row` is the one-based position in the imported data, excluding the header. It is not the physical Excel worksheet row number.
 
+## Internal Use Only and Disclaimer
+
+This application is intended solely for internal use by our team and is not intended for public distribution or external use.
+
+The application is provided “as is,” without warranties of any kind regarding its accuracy, reliability, completeness, or suitability for any particular purpose. Users are responsible for reviewing and validating all outputs before using them in analyses, reports, or decisions.
+
+The developers and our team disclaim liability for any errors, omissions, losses, damages, or other consequences arising from the use of this application or reliance on its outputs.
