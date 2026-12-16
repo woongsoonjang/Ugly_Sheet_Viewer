@@ -32,7 +32,22 @@ The app uses custom CSS embedded in `app.R`; no additional theme package is requ
 Install the required packages in an R console (only once):
 
 ```r
-install.packages(c("shiny", "readxl", "DT"))
+
+required_packages <- c("shiny", "readxl", "DT")
+
+missing_packages <- setdiff(
+  required_packages,
+  rownames(installed.packages())
+)
+
+if (length(missing_packages) > 0) {
+  install.packages(
+    missing_packages,
+    repos = "https://cloud.r-project.org"
+  )
+}
+
+
 ```
 
 Then download and launch the app:
